@@ -1,16 +1,16 @@
-## Hi there 👋
+👋
+# Hi, I'm Om
 
-<!--
-**codegit-omii/codegit-omii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BTech CSE Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+## Tech Stack
+- Java
+- C++ , C
+- Data Structures & Algorithms
+- Web Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## LeetCode
+[![LeetCode Stats](https://leetcard.jacoblin.cool/code_by_om)](https://leetcode.com/u/code_by_om/)
+
+
+
